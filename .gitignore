@@ -1,0 +1,7 @@
+﻿Scuba Diving Final Code/Blue-Adventures---Premier-Scuba-Diving-Water-Sports/.git_backup_*
+*.pyc
+__pycache__/
+env/
+venv/
+# Ignore nested .git backups
+**/.git_backup_*
